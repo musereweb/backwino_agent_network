@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="FfYzlIuZaRwAdziGRK8Z">
+    <mxGraphModel dx="1030" dy="570" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="CvDfCwMhjAcbMSWms2Ps-8" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="240" y="70" />
+              <mxPoint x="240" y="150" />
+            </Array>
+            <mxPoint x="180" y="70" as="sourcePoint" />
+            <mxPoint x="280" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CvDfCwMhjAcbMSWms2Ps-9" connectable="0" parent="CvDfCwMhjAcbMSWms2Ps-8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="sells for 500 kES" vertex="1">
+          <mxGeometry relative="1" x="-0.1089" y="-5" as="geometry">
+            <mxPoint x="15" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CvDfCwMhjAcbMSWms2Ps-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="trader" vertex="1">
+          <mxGeometry height="60" width="120" x="70" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="CvDfCwMhjAcbMSWms2Ps-12" edge="1" parent="1" source="CvDfCwMhjAcbMSWms2Ps-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="CvDfCwMhjAcbMSWms2Ps-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CvDfCwMhjAcbMSWms2Ps-13" connectable="0" parent="CvDfCwMhjAcbMSWms2Ps-12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="minus cost 12.5 KES" vertex="1">
+          <mxGeometry relative="1" x="-0.3455" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CvDfCwMhjAcbMSWms2Ps-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="buyer payes via mpesa" vertex="1">
+          <mxGeometry height="60" width="120" x="440" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="CvDfCwMhjAcbMSWms2Ps-10" edge="1" parent="1" source="CvDfCwMhjAcbMSWms2Ps-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.25;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="CvDfCwMhjAcbMSWms2Ps-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CvDfCwMhjAcbMSWms2Ps-11" connectable="0" parent="CvDfCwMhjAcbMSWms2Ps-10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="take 8%=40 KES" vertex="1">
+          <mxGeometry relative="1" x="0.2563" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CvDfCwMhjAcbMSWms2Ps-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="person A(Agent)" vertex="1">
+          <mxGeometry height="60" width="120" x="290" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="CvDfCwMhjAcbMSWms2Ps-16" edge="1" parent="1" source="CvDfCwMhjAcbMSWms2Ps-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="CvDfCwMhjAcbMSWms2Ps-7">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="730" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CvDfCwMhjAcbMSWms2Ps-17" connectable="0" parent="CvDfCwMhjAcbMSWms2Ps-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="*200 traders*10 orders" vertex="1">
+          <mxGeometry relative="1" x="0.0644" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CvDfCwMhjAcbMSWms2Ps-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="month 6=5000 KES PROFIT" vertex="1">
+          <mxGeometry height="60" width="120" x="80" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="CvDfCwMhjAcbMSWms2Ps-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="profit" vertex="1">
+          <mxGeometry height="60" width="120" x="680" y="140" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
